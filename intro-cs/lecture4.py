@@ -39,7 +39,7 @@
 # s = "demo loops - fruit loops"
 # for char in s:
 #     if char == 'i' or char == 'u':
-#         print("There is an i or u")
+        # print("There is an i or u")
 
 #####
 
